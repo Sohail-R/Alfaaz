@@ -48,5 +48,24 @@ alfaaz/
 
 ---
 
+## Screenshots:
+Home Page:
+<img width="1470" height="766" alt="image" src="https://github.com/user-attachments/assets/139d898f-88e7-4cd3-9ea0-bdc161eea17e" />
+
+Reading:
+
+<img width="889" height="734" alt="image" src="https://github.com/user-attachments/assets/254632c9-2d40-4443-8cff-e79ed27d0d6d" />
+
+
+Vocabulary:
+
+<img width="813" height="611" alt="image" src="https://github.com/user-attachments/assets/7309e607-6b3c-4dad-a7bf-8964935fecea" />
+
+
+Flashcards:
+
+<img width="812" height="598" alt="image" src="https://github.com/user-attachments/assets/4e24de50-e86b-43da-8cb6-b91c666f2c75" />
+
+<img width="809" height="583" alt="image" src="https://github.com/user-attachments/assets/2b23a86a-69b5-40f0-bc2b-0972800df8b7" />
 
 
