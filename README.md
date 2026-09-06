@@ -1,7 +1,6 @@
 # Alfaaz — الفاظ
 This is my passion project for learning Urdu vocabulary, derived from poetry shared on rekhta.org.
 
-Live at https://alfaaz-production.up.railway.app/
 
 ## Features:
 Nastaliq Script: Alfaaz uses the authentic native Urdu Nastaliq script read from right to left.
